@@ -1,29 +1,22 @@
-# Hi, I'm Mohamed 👋
+# Hi, I'm Mohamed
 
-Software engineer building backend systems, developer tools and AI products.
+Software engineer working on production RAG / LLM systems and distributed infrastructure.
 
-Currently building:
+## Currently
 
-- test-scale — distributed load-testing platform written in Go
-- Dhikra — an adhkar app designed around calm instead of engagement
-- Articles about backend engineering, AI systems and software architecture
+- [test-scale](https://github.com/MohamedBenTaher/test-scale) — distributed HTTP load testing in Go (NATS, Kubernetes, OpenTelemetry)
+- Production RAG at InnovX — LangGraph, FastAPI, pgvector
+- Writing at [mohamedbentaher.com](https://mohamedbentaher.com)
 
-## What I enjoy
+## Focus
 
-- Software engineering
-- Distributed systems
-- Performance optimization
-- AI applications
-- Product engineering
+Distributed backends, observability, and LLM systems that stay correct under load.
 
-## Tech
-
-Go • Java • Python • TypeScript • PostgreSQL • Docker • Linux
+Go · Python · TypeScript · PostgreSQL · Kubernetes · Azure
 
 ## Find me
 
-🌍 [mohamedbentaher.com](https://mohamedbentaher.com)
+- [mohamedbentaher.com](https://mohamedbentaher.com)
+- [LinkedIn](https://www.linkedin.com/in/mohamed-ben-taher/)
 
-💼 [LinkedIn](https://www.linkedin.com/in/mohamed-ben-taher/)
-
-📫 Open to interesting conversations and collaborations.
+Open to AI/LLM and distributed systems roles.
