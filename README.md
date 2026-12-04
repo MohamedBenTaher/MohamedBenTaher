@@ -1,7 +1,7 @@
 # Hi, I'm Mohamed 👋
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=MohamedBenTaher&theme=0)](https://git-wrapped.com/profiles/MohamedBenTaher)
 
 Software engineer building backend systems, developer tools and AI products.
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=MohamedBenTaher&theme=0)](https://git-wrapped.com/profiles/MohamedBenTaher)
 Currently building:
 
 - [test-scale](https://github.com/MohamedBenTaher/test-scale) — distributed load-testing platform written in Go
